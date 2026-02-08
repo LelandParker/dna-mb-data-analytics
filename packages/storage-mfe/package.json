@@ -12,7 +12,7 @@
     "@testing-library/react": "^12.1.2",
     "@testing-library/user-event": "^13.5.0",
     "autoprefixer": "^10.4.2",
-    "axios": "^0.26.0",
+    "axios": "^1.13.4",
     "babel-eslint": "^10.1.0",
     "babel-loader": "^8.2.3",
     "chonky": "^2.3.2",
@@ -29,7 +29,7 @@
     "react": "^17.0.2",
     "react-ace": "^9.5.0",
     "react-dom": "^17.0.2",
-    "react-pdf": "^5.7.2",
+    "react-pdf": "^10.3.0",
     "react-redux": "^7.2.6",
     "react-router-dom": "^5.3.0",
     "redux": "^4.1.2",
@@ -40,7 +40,7 @@
     "web-vitals": "^2.1.4",
     "webpack": "^5.70.0",
     "webpack-cli": "^4.9.2",
-    "webpack-dev-server": "^4.7.4",
+    "webpack-dev-server": "^5.2.3",
     "webpack-server": "^0.1.2"
   },
   "scripts": {
